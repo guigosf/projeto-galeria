@@ -6,13 +6,17 @@ import { App } from './app';
 import { Header } from './template/header/header';
 import { Footer } from './template/footer/footer';
 import { Home } from './components/home/home';
+import { ListarVoos } from './components/voos/listar-voos/listar-voos';
+import { CadastrarVoo } from './components/voos/cadastrar-voo/cadastrar-voo';
 
 @NgModule({
   declarations: [
     App,
     Header,
     Footer,
-    Home
+    Home,
+    ListarVoos,
+    CadastrarVoo
   ],
   imports: [
     BrowserModule,
